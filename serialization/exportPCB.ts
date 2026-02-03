@@ -1,5 +1,6 @@
-import { SceneManager, PCBData } from "../engine/SceneManager";
-import { TraceData } from "../primitives/TracePath";
+import { SceneManager } from "../engine/SceneManager";
+import type { PCBData } from "../engine/SceneManager";
+import type { TraceData } from "../primitives/TracePath";
 import * as THREE from "three";
 
 export function exportPCB(sceneManager: SceneManager): string {

@@ -3,11 +3,11 @@ import { createBoard } from "./Board";
 import {
   createSMDPads,
   createDefaultSMDPads,
-  SMDPadData,
-  SMDPadMesh,
+  type SMDPadData,
+  type SMDPadMesh,
 } from "../primitives/SMDPads";
 import { createTraces } from "../primitives/Traces";
-import { TraceData } from "../primitives/TracePath";
+import type { TraceData } from "../primitives/TracePath";
 import { createThroughHoles } from "../primitives/ThroughHoles";
 import { LAYERS } from "./LayerManager";
 import { EdgeRenderer } from "./EdgeRenderer";

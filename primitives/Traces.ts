@@ -2,7 +2,7 @@ import * as THREE from "three";
 import {
   createTraceMesh,
   createDefaultTraces,
-  TraceData,
+  type TraceData,
 } from "./TracePath";
 
 export function createTraces(traces?: TraceData[]): THREE.Group {

@@ -1,6 +1,6 @@
-import { PCBData } from "../engine/SceneManager";
-import { SMDPadData } from "../primitives/SMDPads";
-import { TraceData } from "../primitives/TracePath";
+import type { PCBData } from "../engine/SceneManager";
+import type { SMDPadData } from "../primitives/SMDPads";
+import type { TraceData } from "../primitives/TracePath";
 
 export function importPCB(jsonString: string): PCBData | null {
   try {

@@ -3,6 +3,7 @@ import { SceneManager } from "./SceneManager";
 import { RaycastManager } from "./RaycastManager";
 import { TransformControlsManager } from "./TransformControlsManager";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
+import type { TransformControls } from "three/examples/jsm/controls/TransformControls.js";
 
 export class Engine {
   renderer: THREE.WebGLRenderer;
@@ -15,7 +16,6 @@ export class Engine {
   orbitControls!: OrbitControls;
   canvas: HTMLCanvasElement;
 
-  private onLayerToggle?: (layer: number, visible: boolean) => void;
   private onSelectionChange?: (object: THREE.Object3D | null) => void;
 
   constructor(canvas: HTMLCanvasElement) {
@@ -188,10 +188,6 @@ export class Engine {
     this.camera.aspect = w / h;
     this.camera.updateProjectionMatrix();
     this.renderer.setSize(w, h);
-  }
-
-  setLayerToggleCallback(callback: (layer: number, visible: boolean) => void) {
-    this.onLayerToggle = callback;
   }
 
   toggleLayer(layer: number, visible: boolean) {
